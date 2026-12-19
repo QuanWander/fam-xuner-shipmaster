@@ -1,135 +1,180 @@
 # 梵醺儿舰长 · Fam Xun'er Ship Master
 
-A Helldivers 2 cosmetic mod that replaces the Super Destroyer **Ship Master** with a
-full-body 2D paper-doll of **Fam Xun'er** (梵醺儿) from 《酒鬼女神的酒诡》,
-plus Simplified-Chinese ship-master dialogue, menu easter eggs and a Japanese voice pack.
+> Helldivers 2（绝地潜兵 2）外观 mod：把超级驱逐舰的**舰长**换成《酒鬼女神的酒诡》里的
+> **梵醺儿**全身 2D 纸片人，同时替换中文字幕、名字、菜单彩蛋和日语语音包。
+>
+> 版本 v1.0.0 ｜ 2026-12-19 ｜ 主语言：简体中文
 
-![preview](screenshots/preview_fullbody.webp)
+![预览](screenshots/preview_fullbody.webp)
 
-## Features
+## 这个 mod 改了什么
 
-- **Ship Master → 梵醺儿 paper-doll**: the vanilla body unit (`15599629815890585244`) and head unit
-  (`9643537781887936485`) are both replaced by a single full-body cutout (2016×4109, from
-  `T_FAM_STAND1_I_TYPEA`) on an alpha-clip material.
-- **Head look-at**: the card is skinned to the `head_aim` bone, so when you stand in front of her
-  she turns to face you with her head — no dialogue needed. Side/behind will not turn (neck limit,
-  same as vanilla). No custom script/loader.
-- **Chinese text**: 49 Ship Master lines (Simplified Chinese) rewritten as 梵醺儿 lines
-  (original timing codes kept); her name tag becomes 梵醺儿; four menu strings:
-  退出游戏→今夜到此为止, 继续游戏→再干一杯, 主菜单→回到吧台, 重新开始→再干一轮.
-- **Japanese voice**: the Japanese Ship Master voice bank (328 streams) is replaced with
-  梵醺儿 voice clips extracted from 《酒诡》. Works only when the in-game voice language is
-  **Japanese**; the English voice bank is untouched.
+- **舰长模型 → 梵醺儿 全身纸片人**
+  - 原版舰长的身体 unit（`15599629815890585244`）和头 unit（`9643537781887936485`）都换成了同一张
+    全身立绘（2016×4109，取自《酒诡》的 `T_FAM_STAND1_I_TYPEA`），用硬边透明（alpha clip）材质。
+  - 原来那个光头的脑袋已经去掉，不会出现"两个头"。
+- **会跟着你转（正面范围）**
+  - 纸片绑在 `head_aim` 骨头上，跟着舰长的"头部注视"一起动。
+  - **不按 E 对话也会转**：你站在她正面时，她（和纸片）会跟着你的位置转头看过来。
+  - 受脖子角度限制，走到**侧面/背后**不会转（和原版人物一样）；不是 360° 全向 billboard。
+- **简体中文文本**
+  - 49 条舰长台词改成梵醺儿的台词（原版的时间码保留，不会串口型）。
+  - 名字「舰长」→「梵醺儿」。
+  - 菜单彩蛋 4 条：退出游戏→今夜到此为止；继续游戏→再干一杯；主菜单→回到吧台；重新开始→再干一轮。
+- **日语语音包**
+  - 日语语音里的舰长语音（328 条）全部替换成梵醺儿的语音。
+  - **需要把游戏语音语言设为「日本語」才生效**；英文语音没改。
 
-Defaults: **text = Simplified Chinese only; voice = the Japanese ship-master bank.**
-No other language text/voice is changed in this release.
+**语言默认**：文本只改了**简体中文**；语音只替换了**日语**舰长语音包。其它语言仍是原版。
 
-## Requirements / Compatibility
+## 兼容性
 
-- Helldivers 2 (PC). Tested on the game version current at 2026-12-19.
-- Pure archive patches: **no DLL, no loader, no extra tools**.
-- Targets archive hosts `9ba626afa44a3aa3` (text + unit) and `f684a08f07d67b9d` (Japanese voice).
-  Any mod that touches the same hosts/slots will conflict.
+- Helldivers 2（PC）。测试于 2026-12-19 的当前游戏版本。
+- 纯资源补丁：**不需要 DLL、不需要 loader、不需要额外工具**。
+- 占用宿主：`9ba626afa44a3aa3`（文本 + 纸片人 unit）和 `f684a08f07d67b9d`（日语语音）。
+  跟使用同一宿主/槽位的其它 mod 会冲突。
+- 外观 mod 一般只在本机客户端可见，别人看到的是原版。（联机只改自己看到的东西）
 
-## Install
+## 安装
 
-### Option A — one click (recommended)
+### 方式一：一键安装（推荐）
 
-1. Close Helldivers 2.
-2. Extract this zip anywhere (e.g. `Desktop\FamXunEr_Shipmaster_v1.0.0`).
-3. Double-click **`install.bat`**.
-   - It finds `Helldivers 2\data` via the Steam registry / library folders. If it cannot find
-     the game, drag the game's `data` folder into the window and press Enter.
-   - It refuses to run while the game is running; it copies the 6 files and verifies their SHA-256.
-   - If Windows SmartScreen warns about the `.bat`, choose "More info → Run anyway", or use Option B.
-4. Start the game.
-5. Language settings: **text language = 简体中文**; for the voice pack, **Options → Audio → Voice
-   language → 日本語**.
+1. **把 zip 完整解压到一个文件夹**（例如 `桌面\FamXunEr_Shipmaster_v1.0.0`）。
+   不要直接在压缩包里双击。
+2. **完全退出游戏**（安装脚本发现游戏在运行会拒绝继续）。
+3. 双击 **`install.bat`**。
+   - 脚本会自动通过 Steam 注册表 / 库文件夹找 `Helldivers 2\data`；
+     找不到时会把窗口停下来，你**把游戏里的 `data` 文件夹拖进窗口**再按回车就行。
+   - 它会把 6 个 patch 文件复制进 `data`，并逐个校验 SHA-256，最后显示
+     `Installed 6 / 6 files. Start the game!`。
+   - 如果 Windows 弹出 SmartScreen（蓝色的"已保护你的电脑"）：点 **更多信息 → 仍要运行**。
+     不放心也可以关掉窗口，用下面的「方式二」手动安装。
+   - 如果发现同名文件内容不同（旧版本或别的 mod），会黄色提示 `NOTE ... overwriting`。
+4. 启动游戏。
+5. 语言设置（重要）：
+   - 文本语言：**简体中文**
+   - 语音语言：**日本語**（想听梵醺儿日语语音的话）
 
-### Option B — manual
+> 装完如果游戏提示更新、或你用 Steam「验证游戏文件完整性」，补丁文件会被删掉，需要重新装一次。
 
-1. Close the game.
-2. Copy these 6 files into `steamapps/common/Helldivers 2/data/`:
+### 方式二：手动安装（没有脚本也能装）
 
-| file | size |
-|---|---:|
-| `9ba626afa44a3aa3.patch_0` | 555,488 B — Chinese text |
-| `9ba626afa44a3aa3.patch_1` | 324,224 B — unit replacement (body + head) |
-| `9ba626afa44a3aa3.patch_1.gpu_resources` | 27,662,880 B — textures/mesh GPU data |
-| `9ba626afa44a3aa3.patch_1.stream` | 0 B (required) |
-| `f684a08f07d67b9d.patch_0` | 84,480 B — Japanese voice toc |
-| `f684a08f07d67b9d.patch_0.stream` | 14,781,600 B — Japanese voice audio |
+1. 关闭游戏。
+2. 把下面 6 个文件复制到 `steamapps\common\Helldivers 2\data\`（Steam 库 → 右键 Helldivers 2 →
+   管理 → 浏览本地文件 → `data`）：
 
-3. Start the game. (For the voice pack: Options → Audio → Voice language → 日本語.)
+| 文件 | 大小 | 作用 |
+|---|---:|---|
+| `9ba626afa44a3aa3.patch_0` | 555,488 B | 中文字幕（49 条 + 名字 + 菜单） |
+| `9ba626afa44a3aa3.patch_1` | 324,224 B | 纸片人 unit（身体 + 头） |
+| `9ba626afa44a3aa3.patch_1.gpu_resources` | 27,662,880 B | 纸片人的贴图/网格数据 |
+| `9ba626afa44a3aa3.patch_1.stream` | 0 B（必须保留） | 空流文件，不能缺 |
+| `f684a08f07d67b9d.patch_0` | 84,480 B | 日语语音表 |
+| `f684a08f07d67b9d.patch_0.stream` | 14,781,600 B | 日语语音音频 |
 
-The zip also contains `manifest.json` / install scripts; mod managers that support this manifest
-format may import the zip directly. The 6 patch files above are the whole mod.
+3. 启动游戏。语音语言设「日本語」、文本语言设「简体中文」。
 
-## Uninstall
+> 这 6 个文件就是 mod 的全部。zip 里的 `install.bat`、`uninstall.bat`、`install.ps1`、
+> `uninstall.ps1`、`manifest.json`、`README.md`、`CHANGELOG.md`、`screenshots` 都不用复制。
 
-### One click (recommended)
+## 卸载
 
-1. Close the game.
-2. Double-click **`uninstall.bat`** in the extracted mod folder.
-   - It deletes **only the 6 files this mod added**, and only after their SHA-256 matches the
-     v1.0.0 files. Nothing else is touched.
-   - This mod adds new patch files only — it never overwrote an original game file, so a normal
-     uninstall does **not** require "verify integrity of game files" or redownloading the game.
-   - If a same-named file has different content (another mod or an older/newer version), it is
-     skipped and reported. To remove such files anyway:
+### 方式一：一键卸载（推荐）
+
+1. 关闭游戏。
+2. 双击 **`uninstall.bat`**。
+   - 脚本会用同样的方法找到 `data` 文件夹（找不到就拖进去）。
+   - 它**只删除本 mod 新增的这 6 个文件**，而且删之前先核对 SHA-256——别的文件一概不碰。
+   - 看到 `removed ...` 六行 + `Uninstall complete: removed 6 file(s)` 就卸干净了。
+   - 如果同名文件的内容和 v1.0.0 不一样（比如你装过别的版本 / 别的 mod），它会**跳过并提示
+     `SKIPPED`**，不会乱删。确认那是旧版本的话可以强制删：
      `powershell -ExecutionPolicy Bypass -File uninstall.ps1 -Force`
-   - If the data folder cannot be found automatically, drag the game's `data` folder into the window.
+3. **不需要**去 Steam「验证游戏文件完整性」。
+   因为这个 mod 没有覆盖任何原版文件，只是新增了 6 个 patch；删掉它们就等于回到原版。
 
-### Manual
+### 方式二：手动卸载
 
-Delete the 6 files listed above from `data/`. They are new files; no original game file is
-overwritten. (Use Steam → Verify integrity only if you manually deleted the wrong things or
-something still looks broken.)
+把上面表格里的 6 个文件名从 `data` 文件夹里删掉即可（`9ba626afa44a3aa3.patch_0`、
+`9ba626afa44a3aa3.patch_1`、`9ba626afa44a3aa3.patch_1.gpu_resources`、
+`9ba626afa44a3aa3.patch_1.stream`、`f684a08f07d67b9d.patch_0`、`f684a08f07d67b9d.patch_0.stream`）。
 
-## Package contents
+**什么时候才需要 Steam 验证完整性？** 只有你手动删错了别的文件、或者改坏了别的东西时才需要：
+Steam 库 → 右键 Helldivers 2 → 属性 → 已安装文件 → 验证游戏文件完整性。
 
-- 6 patch files (see table above)
-- `install.bat` / `install.ps1` — one-click installer (auto-find data folder + SHA-256 check)
-- `uninstall.bat` / `uninstall.ps1` — one-click uninstaller (deletes only these 6 files after SHA-256 check)
-- `manifest.json`, `README.md`, `CHANGELOG.md`, `screenshots/`
+## 常见问题（FAQ）
 
-## Known issues / limitations
+**Q：进游戏舰长没变化？**
+A：① 确认 6 个文件确实在 `Helldivers 2\data` 里（不是解压到了别的文件夹）；
+② 确认没有别的 mod 也改了 `9ba626afa44a3aa3` 的同名槽位（会冲突）；
+③ 完全退出游戏再重开一次。
 
-- The vanilla ship-master's yellow handheld **PDA is still there** and follows her rotation.
-  We could not identify which asset draws it (it is not in the body/head units).
-- The paper-doll only turns within the head look-at cone (front). Walking to her side/back
-  leaves it facing the old direction (vanilla neck limit).
-- Text is Simplified Chinese only; other languages fall back to vanilla.
-- Uses a flat stand-in normal map; shading is flatter than the original model.
+**Q：文本没变成梵醺儿台词？**
+A：文本只改了**简体中文**。请确认游戏文本语言是简体中文。
 
-## Credits / Legal
+**Q：语音没变？**
+A：语音只替换了**日语**舰长语音。请到 选项 → 音频 → 语音语言 → 日本語。
+英文语音没有改。
 
-- Mod by the **梵醺儿舰长** project, built with HD2SDK-CommunityEdition (Blender addon).
-- Character art, lines and voice are from 《酒鬼女神的酒诡》. Helldivers 2 is © Arrowhead Game
-  Studios / Sony. All rights belong to their respective owners.
-- **Fan-made, non-commercial.** Not affiliated with or endorsed by Arrowhead or the original game.
-  If a rights holder objects, the mod will be taken down.
+**Q：为什么走到她侧面/背后，纸片就不对着我了？**
+A：纸片绑的是原版舰长头部的 look-at 骨，所以只能跟着"脖子能转到"的正面范围转；
+走到侧面/背后原版人物的头也不会转过去。不按 E 对话也会在正面范围内跟着你转。
+
+**Q：为什么她手里还有一个黄色平板（PDA）？**
+A：已知问题。原版舰长手里的 PDA 是另一个东西，我们没找到它在哪个资源里，所以它还留着，
+并且会跟着她一起转。不影响纸片人本体。
+
+**Q：纸片人画质/光影有点平？**
+A：用的是硬边透明材质 + 一张占位的平面法线贴图，所以比原 3D 模型的光影平一些。
+
+**Q：装了之后别的 mod 不生效 / 冲突了？**
+A：这个 mod 用了 `9ba626afa44a3aa3` 的 patch_0、patch_1 和 `f684a08f07d67b9d` 的 patch_0。
+如果别的 mod 也用同样的宿主槽位，只能二选一。用 `uninstall.bat` 卸掉本 mod 就能恢复别的。
+
+**Q：这个 mod 会影响成就/联机吗？**
+A：它只改本地外观/文本/语音，不改数值和玩法；没有 DLL/loader。是否使用 mod 风险自负，
+建议先备份喜欢的存档/设置（一般不需要）。
+
+**Q：以后游戏更新了还能用吗？**
+A：测试于 2026-12-19 的版本。游戏更新后补丁可能失效或需要重新适配；失效时先卸载更新即可。
+
+## 文件清单（zip 里有什么）
+
+- 6 个 patch 文件（见上表）
+- `install.bat` / `install.ps1` — 一键安装脚本
+- `uninstall.bat` / `uninstall.ps1` — 一键卸载脚本
+- `manifest.json` — 供支持该格式的 mod 管理器识别
+- `README.md`（本文件）、`CHANGELOG.md`、`screenshots/`（3 张实机截图）
+
+## 已知问题 / 限制
+
+- 原版舰长的黄色手持 **PDA 还在**，并且会跟着她转。
+- 纸片人只会在**正面 look-at 范围**内跟着玩家转（脖子角度限制），不是 360° 全向 billboard。
+- 文本只有简体中文；其它语言保持原版。
+- 平面法线是占位图，光影比原模型平。
+- 版本：v1.0.0（2026-12-19）。
+
+## 版权 / 声明
+
+- 本 mod 由「梵醺儿舰长」项目制作，使用 HD2SDK-CommunityEdition（Blender 插件）构建。
+- 角色立绘、台词、语音均来自《酒鬼女神的酒诡》；Helldivers 2 版权归 Arrowhead Game Studios / Sony 所有。
+  所有权利归各自作者。
+- **非商业同人作品**，与 Arrowhead 及原作品官方无关。若权利方有异议，将下架。
 
 ---
 
-# 中文说明（简版）
+## English (short)
 
-把超级驱逐舰的**舰长**换成《酒鬼女神的酒诡》里的**梵醺儿**全身纸片人。
+Helldivers 2 cosmetic mod: replaces the Super Destroyer **Ship Master** with a full-body 2D
+paper-doll of **Fam Xun'er** (梵醺儿) from 《酒鬼女神的酒诡》.
 
-- 身体 + 脑袋两个 unit 都换成同一张 2016×4109 全身立绘（alpha clip 硬边透明）。
-- 纸片绑在 `head_aim` 骨上：**不按 E 对话**，只要你站在她正面，它就会跟着舰长转头的动作看向你
-  （脖子角度限制，侧面/背后不转，和原版一样）。
-- 中文字幕 49 条舰长台词 → 梵醺儿台词；名字改成梵醺儿；菜单彩蛋 4 条。
-- 日语语音（328 条）换成梵醺儿语音；需要游戏里「语音语言 = 日本語」才生效。
-- 已知问题：原版舰长的黄色 **PDA 还在**，会跟着转；没有做 360° 全向 billboard。
-
-**安装（一键）**：解压 zip → 关掉游戏 → 双击 `install.bat`。脚本会自动找 Steam 里
-`Helldivers 2/data` 目录（找不到时把 data 文件夹拖进窗口按回车），校验 SHA-256 后复制 6 个文件。
-手动安装：把 6 个文件（见上表）直接复制到 `Helldivers 2/data/`。
-
-**卸载（一键）**：关掉游戏 → 双击 `uninstall.bat`。它**只删这 6 个新增文件，而且先校验 SHA-256**，
-不会动别的；本 mod 没覆盖任何原文件，所以卸载**不用** Steam「验证游戏文件完整性」。
-如果同名文件内容不符（别的 mod/别的版本），脚本会跳过并提示；确实要删可运行
-`powershell -ExecutionPolicy Bypass -File uninstall.ps1 -Force`。手动卸载直接删这 6 个文件也一样。
-
-素材来自《酒鬼女神的酒诡》与 Helldivers 2，版权归各自作者；本 mod 为非商业同人作品。
+- Text: Simplified Chinese only. Voice: Japanese ship-master bank replaced (set voice language = 日本語).
+- Head look-at: stands in front of her → the card turns to face you with her head, no dialogue needed
+  (neck-angle cone only, not 360°).
+- 49 ship-master lines + name + 4 menu strings; 328 Japanese voice streams.
+- Install: extract the zip, close the game, run `install.bat` (auto-finds `Helldivers 2\data`,
+  SHA-256 verified) or copy the 6 patch files into `data\`.
+- Uninstall: run `uninstall.bat` — deletes only the 6 added files after SHA-256 check;
+  no Steam "verify integrity" needed.
+- Known issue: the vanilla yellow PDA is still there and follows the turn.
+- Fan-made, non-commercial. Character art/lines/voice from 《酒鬼女神的酒诡》;
+  Helldivers 2 © Arrowhead Game Studios / Sony.

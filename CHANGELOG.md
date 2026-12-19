@@ -10,5 +10,7 @@
 - 328-stream Japanese voice pack from 《酒诡》.
 - One-click install/uninstall scripts (`install.bat`, `uninstall.bat`): auto-find the game,
   SHA-256 verify, delete only the 6 added files — no Steam "verify integrity" needed.
+- Docs: full Simplified-Chinese README / tutorial (install, uninstall, FAQ, known issues);
+  short English summary kept at the bottom.
 - Known issues: vanilla handheld PDA still visible and follows the turn; not a full 360° billboard;
   Chinese text only.
