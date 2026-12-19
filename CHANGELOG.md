@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.6 — 2026-12-19
+
+- **English text support**: all 283 Ship Master lines now also replace English (US & UK) subtitles with the **official English lines from Drunken Goddess Reflux** (same line pool / same order as the Chinese version; not machine-translated).
+- English name and menu easter eggs use official Drunken Goddess Reflux strings: `Brostrom` → `Femme Soule`, `Last Call`, `One more toast!`, `Back to the Bar`, `Retry`, `Go back to the bar`, `Bottoms up.`; CREDITS and its skip prompt stay vanilla English.
+- English voice is untouched; Japanese voice pack unchanged.
+- zh-CN content is identical to v1.1.5.
+
 ## 1.1.5 — 2026-12-19
 
 - Corrected the character's official English name to **Femme Soule** (previously written "Fam Xun'er").
