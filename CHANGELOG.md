@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.5 — 2026-12-19
+
+- Corrected the character's official English name to **Femme Soule** (previously written "Fam Xun'er").
+  README, manifest, installer messages, package / zip name and the mod page now use Femme Soule.
+  No in-game content changed.
+
 ## 1.1.4 — 2026-12-19
 
 - Hide the vanilla yellow PDA the Ship Master holds: unit `computer_tablet` (14970376349450767867)
