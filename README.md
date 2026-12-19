@@ -3,7 +3,7 @@
 > Helldivers 2（绝地潜兵 2）外观 mod：把超级驱逐舰的**舰长**换成《酒鬼女神的酒诡》里的
 > **梵醺儿**全身 2D 纸片人，同时替换中文字幕、名字、菜单彩蛋和日语语音包。
 >
-> 版本 v1.1.3 ｜ 2026-12-19 ｜ 主语言：简体中文
+> 版本 v1.1.4 ｜ 2026-12-19 ｜ 主语言：简体中文
 
 ![预览](screenshots/preview_fullbody.webp)
 
@@ -13,6 +13,7 @@
   - 原版舰长的身体 unit（`15599629815890585244`）和头 unit（`9643537781887936485`）都换成了同一张
     全身立绘（2016×4109，取自《酒诡》的 `T_FAM_STAND1_I_TYPEA`），用硬边透明（alpha clip）材质。
   - 材质用 `alphaclip+`，带一张 **Emission 自发光**贴图（立绘亮度的 92%）→ 船内暗处脸也看得清。
+  - 原版舰长手里的黄色 **PDA 也隐藏了**：`computer_tablet` 的全部 5 个 LOD 都换成地下小三角。
   - 原来那个光头的脑袋已经去掉，不会出现"两个头"。
 - **会跟着你转（正面范围）**
   - 纸片绑在 `head_aim` 骨头上，跟着舰长的"头部注视"一起动。
@@ -40,7 +41,7 @@
 
 ### 方式一：一键安装（推荐）
 
-1. **把 zip 完整解压到一个文件夹**（例如 `桌面\FamXunEr_Shipmaster_v1.1.3`）。
+1. **把 zip 完整解压到一个文件夹**（例如 `桌面\FamXunEr_Shipmaster_v1.1.4`）。
    不要直接在压缩包里双击。
 2. **完全退出游戏**（安装脚本发现游戏在运行会拒绝继续）。
 3. 双击 **`install.bat`**。
@@ -87,7 +88,7 @@
    - 脚本会用同样的方法找到 `data` 文件夹（找不到就拖进去）。
    - 它**只删除本 mod 新增的这 6 个文件**，而且删之前先核对 SHA-256——别的文件一概不碰。
    - 看到 `removed ...` 六行 + `Uninstall complete: removed 6 file(s)` 就卸干净了。
-   - 如果同名文件的内容和 v1.1.3 不一样（比如你装过别的版本 / 别的 mod），它会**跳过并提示
+   - 如果同名文件的内容和 v1.1.4 不一样（比如你装过别的版本 / 别的 mod），它会**跳过并提示
      `SKIPPED`**，不会乱删。确认那是旧版本的话可以强制删：
      `powershell -ExecutionPolicy Bypass -File uninstall.ps1 -Force`
 3. **不需要**去 Steam「验证游戏文件完整性」。
@@ -120,9 +121,8 @@ A：语音只替换了**日语**舰长语音。请到 选项 → 音频 → 语�
 A：纸片绑的是原版舰长头部的 look-at 骨，所以只能跟着"脖子能转到"的正面范围转；
 走到侧面/背后原版人物的头也不会转过去。不按 E 对话也会在正面范围内跟着你转。
 
-**Q：为什么她手里还有一个黄色平板（PDA）？**
-A：已知问题。原版舰长手里的 PDA 是另一个东西，我们没找到它在哪个资源里，所以它还留着，
-并且会跟着她一起转。不影响纸片人本体。
+**Q：她手里还有原版的黄色平板（PDA）吗？**
+A：没有了。v1.1.4 把 `computer_tablet`（14970376349450767867）的 5 个 LOD 全部隐藏了；实机确认 PDA 消失，暂未发现影响其它终端。
 
 **Q：纸片人画质/光影有点平？**
 A：用的是硬边透明 + 自发光材质（Emission 压到 92%），暗处也清晰可见；法线贴图仍是占位的平面图，所以比原 3D 模型的光影平一些。
@@ -148,11 +148,11 @@ A：测试于 2026-12-19 的版本。游戏更新后补丁可能失效或需要�
 
 ## 已知问题 / 限制
 
-- 原版舰长的黄色手持 **PDA 还在**，并且会跟着她转。
+- v1.1.4 起原版黄色 PDA 已隐藏（`computer_tablet` 的 5 个 LOD）。
 - 纸片人只会在**正面 look-at 范围**内跟着玩家转（脖子角度限制），不是 360° 全向 billboard。
 - 文本只有简体中文；其它语言保持原版。
 - 自带 92% 亮度的自发光（暗处可见），但平面法线是占位图，光影比原模型平。
-- 版本：v1.1.3（2026-12-19）。
+- 版本：v1.1.4（2026-12-19）。
 
 ## 版权 / 声明
 
@@ -177,6 +177,6 @@ paper-doll of **Fam Xun'er** (梵醺儿) from 《酒鬼女神的酒诡》.
   SHA-256 verified) or copy the 6 patch files into `data\`.
 - Uninstall: run `uninstall.bat` — deletes only the 6 added files after SHA-256 check;
   no Steam "verify integrity" needed.
-- Known issue: the vanilla yellow PDA is still there and follows the turn.
+- v1.1.4: the vanilla yellow PDA (`computer_tablet`) is hidden too — all 5 LODs replaced by an off-screen triangle.
 - Fan-made, non-commercial. Character art/lines/voice from 《酒鬼女神的酒诡》;
   Helldivers 2 © Arrowhead Game Studios / Sony.
