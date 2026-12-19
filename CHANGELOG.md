@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.4 — 2026-12-19
+
+- Hide the vanilla yellow PDA the Ship Master holds: unit `computer_tablet` (14970376349450767867)
+  has 5 LOD raw meshes; all 5 are now replaced by an off-screen tiny triangle.
+  Verified in game: PDA gone, no other issue found.
+- Screenshot `preview_closeup` replaced with the new self-lit, PDA-free shot.
+
 ## 1.1.3 — 2026-12-19
 
 - Paper-doll material switched from `alphaclip` to `alphaclip+` with an **Emission** map
