@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.3 — 2026-12-19
+
+- Paper-doll material switched from `alphaclip` to `alphaclip+` with an **Emission** map
+  (the portrait at 92% brightness): the face stays readable in the dark parts of the ship.
+- No other changes (same 283 ship-master lines, model, head look-at, Japanese voice).
+
 ## 1.1.2 — 2026-12-19
 
 - Text: localized remaining menu entries — “开始教程” → “先干为敬”, “工作人员名单” → “幕后酒保名单”,
