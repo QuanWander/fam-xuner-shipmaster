@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.2 — 2026-12-19
+
+- Text: localized remaining menu entries — “开始教程” → “先干为敬”, “工作人员名单” → “幕后酒保名单”,
+  and the skip prompt → “要跳过余下的幕后酒保名单吗？”.
+- No other changes (same 283 ship-master lines, paper-doll and Japanese voice pack).
+
 ## 1.1.1 — 2026-12-19
 
 - Text: localized the remaining button “独自返回飞船” → “独自回吧台”.
