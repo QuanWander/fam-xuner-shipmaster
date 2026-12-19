@@ -3,7 +3,7 @@
 > Helldivers 2（绝地潜兵 2）外观 mod：把超级驱逐舰的**舰长**换成《酒鬼女神的酒诡》里的
 > **梵醺儿**全身 2D 纸片人，同时替换中文字幕、名字、菜单彩蛋和日语语音包。
 >
-> 版本 v1.0.0 ｜ 2026-12-19 ｜ 主语言：简体中文
+> 版本 v1.1.0 ｜ 2026-12-19 ｜ 主语言：简体中文
 
 ![预览](screenshots/preview_fullbody.webp)
 
@@ -18,7 +18,7 @@
   - **不按 E 对话也会转**：你站在她正面时，她（和纸片）会跟着你的位置转头看过来。
   - 受脖子角度限制，走到**侧面/背后**不会转（和原版人物一样）；不是 360° 全向 billboard。
 - **简体中文文本**
-  - 49 条舰长台词改成梵醺儿的台词（原版的时间码保留，不会串口型）。
+- **283 条舰长台词**改成梵醺儿的台词（通过转写 328 条英文舰长语音反查出来的；原版的时间码保留，不会串口型）。
   - 名字「舰长」→「梵醺儿」。
   - 菜单彩蛋 4 条：退出游戏→今夜到此为止；继续游戏→再干一杯；主菜单→回到吧台；重新开始→再干一轮。
 - **日语语音包**
@@ -39,7 +39,7 @@
 
 ### 方式一：一键安装（推荐）
 
-1. **把 zip 完整解压到一个文件夹**（例如 `桌面\FamXunEr_Shipmaster_v1.0.0`）。
+1. **把 zip 完整解压到一个文件夹**（例如 `桌面\FamXunEr_Shipmaster_v1.1.0`）。
    不要直接在压缩包里双击。
 2. **完全退出游戏**（安装脚本发现游戏在运行会拒绝继续）。
 3. 双击 **`install.bat`**。
@@ -65,7 +65,7 @@
 
 | 文件 | 大小 | 作用 |
 |---|---:|---|
-| `9ba626afa44a3aa3.patch_0` | 555,488 B | 中文字幕（49 条 + 名字 + 菜单） |
+| `9ba626afa44a3aa3.patch_0` | 550,128 B | 中文字幕（283 条 + 名字 + 菜单） |
 | `9ba626afa44a3aa3.patch_1` | 324,224 B | 纸片人 unit（身体 + 头） |
 | `9ba626afa44a3aa3.patch_1.gpu_resources` | 27,662,880 B | 纸片人的贴图/网格数据 |
 | `9ba626afa44a3aa3.patch_1.stream` | 0 B（必须保留） | 空流文件，不能缺 |
@@ -86,7 +86,7 @@
    - 脚本会用同样的方法找到 `data` 文件夹（找不到就拖进去）。
    - 它**只删除本 mod 新增的这 6 个文件**，而且删之前先核对 SHA-256——别的文件一概不碰。
    - 看到 `removed ...` 六行 + `Uninstall complete: removed 6 file(s)` 就卸干净了。
-   - 如果同名文件的内容和 v1.0.0 不一样（比如你装过别的版本 / 别的 mod），它会**跳过并提示
+   - 如果同名文件的内容和 v1.1.0 不一样（比如你装过别的版本 / 别的 mod），它会**跳过并提示
      `SKIPPED`**，不会乱删。确认那是旧版本的话可以强制删：
      `powershell -ExecutionPolicy Bypass -File uninstall.ps1 -Force`
 3. **不需要**去 Steam「验证游戏文件完整性」。
@@ -151,7 +151,7 @@ A：测试于 2026-12-19 的版本。游戏更新后补丁可能失效或需要�
 - 纸片人只会在**正面 look-at 范围**内跟着玩家转（脖子角度限制），不是 360° 全向 billboard。
 - 文本只有简体中文；其它语言保持原版。
 - 平面法线是占位图，光影比原模型平。
-- 版本：v1.0.0（2026-12-19）。
+- 版本：v1.1.0（2026-12-19）。
 
 ## 版权 / 声明
 
@@ -170,7 +170,7 @@ paper-doll of **Fam Xun'er** (梵醺儿) from 《酒鬼女神的酒诡》.
 - Text: Simplified Chinese only. Voice: Japanese ship-master bank replaced (set voice language = 日本語).
 - Head look-at: stands in front of her → the card turns to face you with her head, no dialogue needed
   (neck-angle cone only, not 360°).
-- 49 ship-master lines + name + 4 menu strings; 328 Japanese voice streams.
+- 283 ship-master lines (found via Whisper ASR of the 328 EN ship-master streams; v1.0.0 had 49) + name + 4 menu strings; 328 Japanese voice streams.
 - Install: extract the zip, close the game, run `install.bat` (auto-finds `Helldivers 2\data`,
   SHA-256 verified) or copy the 6 patch files into `data\`.
 - Uninstall: run `uninstall.bat` — deletes only the 6 added files after SHA-256 check;

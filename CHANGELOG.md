@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.0 — 2026-12-19
+
+- Text: ship-master lines expanded **49 → 283** — all 282 subtitle keys found by transcribing the 328
+  English ship-master voice streams with Whisper small.en and fuzzy-matching against the US string
+  bank; 234 new keys. All 283 lines now use 梵醺儿 dialogue (timing codes kept).
+- Known: the 234 new lines are filled sequentially from the 236-line 梵醺儿 pool (not always
+  semantically matched to the original line; 47 lines repeat).
+
 ## 1.0.0 — 2026-12-19
 
 - First public release.
