@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1 — 2026-12-19
+
+- Text: localized the remaining button “独自返回飞船” → “独自回吧台”.
+- No other changes (same 283 ship-master lines, paper-doll and Japanese voice pack).
+
 ## 1.1.0 — 2026-12-19
 
 - Text: ship-master lines expanded **49 → 283** — all 282 subtitle keys found by transcribing the 328
