@@ -1,9 +1,9 @@
-# 梵醺儿舰长 · Fam Xun'er Ship Master
+# 梵醺儿舰长 · Femme Soule Ship Master
 
 > Helldivers 2（绝地潜兵 2）外观 mod：把超级驱逐舰的**舰长**换成《酒鬼女神的酒诡》里的
 > **梵醺儿**全身 2D 纸片人，同时替换中文字幕、名字、菜单彩蛋和日语语音包。
 >
-> 版本 v1.1.4 ｜ 2026-12-19 ｜ 主语言：简体中文
+> 版本 v1.1.5 ｜ 2026-12-19 ｜ 主语言：简体中文
 
 ![预览](screenshots/preview_fullbody.webp)
 
@@ -41,7 +41,7 @@
 
 ### 方式一：一键安装（推荐）
 
-1. **把 zip 完整解压到一个文件夹**（例如 `桌面\FamXunEr_Shipmaster_v1.1.4`）。
+1. **把 zip 完整解压到一个文件夹**（例如 `桌面\FemmeSoule_Shipmaster_v1.1.5`）。
    不要直接在压缩包里双击。
 2. **完全退出游戏**（安装脚本发现游戏在运行会拒绝继续）。
 3. 双击 **`install.bat`**。
@@ -88,7 +88,7 @@
    - 脚本会用同样的方法找到 `data` 文件夹（找不到就拖进去）。
    - 它**只删除本 mod 新增的这 6 个文件**，而且删之前先核对 SHA-256——别的文件一概不碰。
    - 看到 `removed ...` 六行 + `Uninstall complete: removed 6 file(s)` 就卸干净了。
-   - 如果同名文件的内容和 v1.1.4 不一样（比如你装过别的版本 / 别的 mod），它会**跳过并提示
+   - 如果同名文件的内容和 v1.1.5 不一样（比如你装过别的版本 / 别的 mod），它会**跳过并提示
      `SKIPPED`**，不会乱删。确认那是旧版本的话可以强制删：
      `powershell -ExecutionPolicy Bypass -File uninstall.ps1 -Force`
 3. **不需要**去 Steam「验证游戏文件完整性」。
@@ -122,7 +122,7 @@ A：纸片绑的是原版舰长头部的 look-at 骨，所以只能跟着"脖子
 走到侧面/背后原版人物的头也不会转过去。不按 E 对话也会在正面范围内跟着你转。
 
 **Q：她手里还有原版的黄色平板（PDA）吗？**
-A：没有了。v1.1.4 把 `computer_tablet`（14970376349450767867）的 5 个 LOD 全部隐藏了；实机确认 PDA 消失，暂未发现影响其它终端。
+A：没有了。v1.1.5 把 `computer_tablet`（14970376349450767867）的 5 个 LOD 全部隐藏了；实机确认 PDA 消失，暂未发现影响其它终端。
 
 **Q：纸片人画质/光影有点平？**
 A：用的是硬边透明 + 自发光材质（Emission 压到 92%），暗处也清晰可见；法线贴图仍是占位的平面图，所以比原 3D 模型的光影平一些。
@@ -148,11 +148,11 @@ A：测试于 2026-12-19 的版本。游戏更新后补丁可能失效或需要�
 
 ## 已知问题 / 限制
 
-- v1.1.4 起原版黄色 PDA 已隐藏（`computer_tablet` 的 5 个 LOD）。
+- v1.1.5 起原版黄色 PDA 已隐藏（`computer_tablet` 的 5 个 LOD）。
 - 纸片人只会在**正面 look-at 范围**内跟着玩家转（脖子角度限制），不是 360° 全向 billboard。
 - 文本只有简体中文；其它语言保持原版。
 - 自带 92% 亮度的自发光（暗处可见），但平面法线是占位图，光影比原模型平。
-- 版本：v1.1.4（2026-12-19）。
+- 版本：v1.1.5（2026-12-19）。
 
 ## 版权 / 声明
 
@@ -166,7 +166,7 @@ A：测试于 2026-12-19 的版本。游戏更新后补丁可能失效或需要�
 ## English (short)
 
 Helldivers 2 cosmetic mod: replaces the Super Destroyer **Ship Master** with a full-body 2D
-paper-doll of **Fam Xun'er** (梵醺儿) from 《酒鬼女神的酒诡》.
+paper-doll of **Femme Soule** (梵醺儿) from 《酒鬼女神的酒诡》.
 
 - Text: Simplified Chinese only. Voice: Japanese ship-master bank replaced (set voice language = 日本語).
 - Head look-at: stands in front of her → the card turns to face you with her head, no dialogue needed
@@ -177,6 +177,6 @@ paper-doll of **Fam Xun'er** (梵醺儿) from 《酒鬼女神的酒诡》.
   SHA-256 verified) or copy the 6 patch files into `data\`.
 - Uninstall: run `uninstall.bat` — deletes only the 6 added files after SHA-256 check;
   no Steam "verify integrity" needed.
-- v1.1.4: the vanilla yellow PDA (`computer_tablet`) is hidden too — all 5 LODs replaced by an off-screen triangle.
+- v1.1.5: the vanilla yellow PDA (`computer_tablet`) is hidden too — all 5 LODs replaced by an off-screen triangle.
 - Fan-made, non-commercial. Character art/lines/voice from 《酒鬼女神的酒诡》;
   Helldivers 2 © Arrowhead Game Studios / Sony.
