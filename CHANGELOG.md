@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.7 — 2026-12-20
+
+- Fixed the Ship Master's speaker name: HD2 picks the Ship Master's surname at random from a pool (Brostrom, Sandberg, Quinto, ...). v1.1.6 only replaced one of them, so other players still saw their own random surname.
+  The title template `#NAME舰长` / `Ship Master #NAME` (Simplified Chinese, English US & UK) is now fixed to `梵醺儿舰长` / `Ship Master Femme Soule`.
+- No other changes: same 283 lines (CN + official EN), same voice pack, same paper-doll model.
+
 ## 1.1.6 — 2026-12-19
 
 - **English text support**: all 283 Ship Master lines now also replace English (US & UK) subtitles with the **official English lines from Drunken Goddess Reflux** (same line pool / same order as the Chinese version; not machine-translated).
