@@ -3,7 +3,7 @@
 > Helldivers 2（绝地潜兵 2）外观 mod：把超级驱逐舰的**舰长**换成《酒鬼女神的酒诡》里的
 > **梵醺儿**全身 2D 纸片人，同时替换中/英文字幕、名字、菜单彩蛋和日语语音包。
 >
-> 版本 v1.1.6 ｜ 2026-12-19 ｜ 主语言：简体中文
+> 版本 v1.1.7 ｜ 2026-12-19 ｜ 主语言：简体中文
 
 ![预览](screenshots/preview_fullbody.webp)
 
@@ -22,7 +22,7 @@
 - **简体中文 + 英文文本**
 - **283 条舰长台词**改成梵醺儿的台词（通过转写 328 条英文舰长语音反查出来的；原版的时间码保留，不会串口型）。
   - **英文版**用《酒鬼女神的酒诡》原作的**官方英文字幕**逐条替换（不是自己翻译）；English (US) 和 English (UK) 都包含。
-  - 名字「舰长」→「梵醺儿」；英文 `Brostrom` → `Femme Soule`。
+  - 名字：HD2 的舰长名字原本是从姓氏池里随机抽的（Brostrom / Sandberg / …）；v1.1.7 把显示模板固定为「梵醺儿舰长」（英：Ship Master Femme Soule），不再受随机姓氏影响。
   - 中文菜单彩蛋：退出游戏→今夜到此为止；继续游戏→再干一杯；主菜单→回到吧台；重新开始→再干一轮；**独自返回飞船→独自回吧台**；**开始教程→先干为敬**；**工作人员名单→幕后酒保名单**（及跳过名单提示）。
   - 英文菜单彩蛋（取自《酒诡》官方 UI/字幕）：QUIT GAME→`Last Call`；RESUME→`One more toast!`；MAIN MENU→`Back to the Bar`；RESTART→`Retry`；RETURN TO SHIP ALONE→`Go back to the bar`；PLAY TUTORIAL→`Bottoms up.`；CREDITS 与跳过名单提示保留原版英文。
 - **日语语音包**
@@ -43,7 +43,7 @@
 
 ### 方式一：一键安装（推荐）
 
-1. **把 zip 完整解压到一个文件夹**（例如 `桌面\FemmeSoule_Shipmaster_v1.1.6`）。
+1. **把 zip 完整解压到一个文件夹**（例如 `桌面\FemmeSoule_Shipmaster_v1.1.7`）。
    不要直接在压缩包里双击。
 2. **完全退出游戏**（安装脚本发现游戏在运行会拒绝继续）。
 3. 双击 **`install.bat`**。
@@ -69,7 +69,7 @@
 
 | 文件 | 大小 | 作用 |
 |---|---:|---|
-| `9ba626afa44a3aa3.patch_0` | 1,753,584 B | 中/英文字幕（283 条 + 名字 + 菜单） |
+| `9ba626afa44a3aa3.patch_0` | 1,753,600 B | 中/英文字幕（283 条 + 名字 + 菜单） |
 | `9ba626afa44a3aa3.patch_1` | 342,672 B | 纸片人 unit（身体 + 头） |
 | `9ba626afa44a3aa3.patch_1.gpu_resources` | 33,190,736 B | 纸片人的贴图/网格数据 |
 | `9ba626afa44a3aa3.patch_1.stream` | 0 B（必须保留） | 空流文件，不能缺 |
@@ -90,7 +90,7 @@
    - 脚本会用同样的方法找到 `data` 文件夹（找不到就拖进去）。
    - 它**只删除本 mod 新增的这 6 个文件**，而且删之前先核对 SHA-256——别的文件一概不碰。
    - 看到 `removed ...` 六行 + `Uninstall complete: removed 6 file(s)` 就卸干净了。
-   - 如果同名文件的内容和 v1.1.6 不一样（比如你装过别的版本 / 别的 mod），它会**跳过并提示
+   - 如果同名文件的内容和 v1.1.7 不一样（比如你装过别的版本 / 别的 mod），它会**跳过并提示
      `SKIPPED`**，不会乱删。确认那是旧版本的话可以强制删：
      `powershell -ExecutionPolicy Bypass -File uninstall.ps1 -Force`
 3. **不需要**去 Steam「验证游戏文件完整性」。
@@ -114,6 +114,9 @@ A：① 确认 6 个文件确实在 `Helldivers 2\data` 里（不是解压到了
 
 **Q：文本没变成梵醺儿台词？**
 A：文本改了**简体中文**和**英文（US/UK）**；请确认游戏文本语言是简体中文或 English，且没有别的 mod 占用同名槽位。
+
+**Q：舰长名字没变成梵醺儿（比如显示成「某某舰长」）？**
+A：v1.1.7 修复了这个随机名字问题——HD2 的舰长名字是从姓氏池随机抽的（Brostrom / Sandberg / …），之前只改了其中一个。v1.1.7 起把名字模板固定成「梵醺儿舰长」/ 英文「Ship Master Femme Soule」，不再受随机姓氏影响。
 
 **Q：语音没变？**
 A：语音只替换了**日语**舰长语音。请到 选项 → 音频 → 语音语言 → 日本語。
@@ -154,7 +157,7 @@ A：测试于 2026-12-19 的版本。游戏更新后补丁可能失效或需要�
 - 纸片人只会在**正面 look-at 范围**内跟着玩家转（脖子角度限制），不是 360° 全向 billboard。
 - 文本支持简体中文和英文（US/UK）；其它语言保持原版。
 - 自带 92% 亮度的自发光（暗处可见），但平面法线是占位图，光影比原模型平。
-- 版本：v1.1.6（2026-12-19）。
+- 版本：v1.1.7（2026-12-19）。
 
 ## 版权 / 声明
 
@@ -180,7 +183,8 @@ paper-doll of **Femme Soule** (梵醺儿) from 《酒鬼女神的酒诡》.
   SHA-256 verified) or copy the 6 patch files into `data\`.
 - Uninstall: run `uninstall.bat` — deletes only the 6 added files after SHA-256 check;
   no Steam "verify integrity" needed.
-- v1.1.6: English text support added — official English lines from Drunken Goddess Reflux for all 283 Ship Master lines (non-English languages untouched).
+- v1.1.7: fixed the Ship Master's random surname problem — the `#NAME舰长` / `Ship Master #NAME` title template is now fixed to `梵醺儿舰长` / `Ship Master Femme Soule`.
+- v1.1.7: English text support added — official English lines from Drunken Goddess Reflux for all 283 Ship Master lines (non-English languages untouched).
 - v1.1.4+: the vanilla yellow PDA (`computer_tablet`) is hidden — all 5 LODs replaced by an off-screen triangle.
 - Fan-made, non-commercial. Character art/lines/voice from 《酒鬼女神的酒诡》;
   Helldivers 2 © Arrowhead Game Studios / Sony.
