@@ -1,7 +1,7 @@
 # 梵醺儿舰长 · Femme Soule Ship Master
 
 > 《绝地潜兵 2》外观 mod / Helldivers 2 cosmetic mod
-> 版本 v1.1.8 ｜ 2026-12-21
+> 版本 v1.1.9 ｜ 2026-12-21
 
 ![预览](screenshots/preview_fullbody.webp)
 
@@ -63,6 +63,7 @@
 
 ### 更新记录
 
+- **v1.1.9**：重建模型材质——4 张贴图改用新的随机唯一 ID，不再复用模板的共享贴图 ID（避免和其它 mod 的贴图互相覆盖导致纸片人全透明）。
 - **v1.1.8**：移除安装/卸载脚本，改为纯手动复制（本说明）；`manifest.json` 去掉空的 `Options` 字段。
 - **v1.1.7**：修复舰长名字随机的问题——名字模板固定为「梵醺儿舰长」/ 英文 `Ship Master Femme Soule`。
 - **v1.1.6**：增加英文文本（《酒诡》官方英文字幕）。
@@ -133,6 +134,7 @@ If you manually renumbered them during install, delete the 6 files you actually 
 
 ### Changelog
 
+- **v1.1.9**: Rebuilt the model material with 4 new random, unique texture IDs (instead of reusing shared template IDs), so other mods can no longer overwrite our textures / alpha mask (which could make the paper-doll fully transparent).
 - **v1.1.8**: Removed the installer/uninstaller scripts; manual copy only (this guide). Removed the empty `Options` field from `manifest.json`.
 - **v1.1.7**: Ship Master name is now fixed to `梵醺儿舰长` / `Ship Master Femme Soule` regardless of the random surname.
 - **v1.1.6**: English text added (official English subtitles from Drunken Goddess Reflux).
