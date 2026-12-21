@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.9 — 2026-12-21
+
+- Rebuilt the paper-doll material so its 4 textures use **new random, unique texture IDs** (HD2SDK `GenerateRandomTextureIDs=True`). Before, we had reused the material template's shared texture IDs (GenerateRandomTextureIDs=False), which can be overwritten by other mods' textures (or overwrite them) — a plausible cause of the paper-doll rendering fully transparent for some users while text/voice still worked.
+- Only `9ba626afa44a3aa3.patch_1` changed (new material ID + 4 new texture IDs; same size 342,672 B). The `.gpu_resources` payload is byte-identical (only the TOC IDs changed).
+- All other files (text patch `patch_0`, Japanese voice, README, manifest) are the same as v1.1.8.
+
 ## 1.1.8 — 2026-12-21
 
 - Removed the installer/uninstaller scripts (`install.bat`, `install.ps1`, `uninstall.bat`, `uninstall.ps1`). Installation is now manual: copy the 6 patch files into `Helldivers 2\data`; uninstall = delete those 6 files. README is now a bilingual (中文 + English) install/uninstall guide.
