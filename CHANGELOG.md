@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.8 — 2026-12-21
+
+- Removed the installer/uninstaller scripts (`install.bat`, `install.ps1`, `uninstall.bat`, `uninstall.ps1`). Installation is now manual: copy the 6 patch files into `Helldivers 2\data`; uninstall = delete those 6 files. README is now a bilingual (中文 + English) install/uninstall guide.
+- `manifest.json`: removed the empty `"Options": []` field (a mod with no options should omit it, per the HD2 modding wiki).
+- README: fixed the changelog label for the v1.1.6 English-text change (was wrongly shown as v1.1.7).
+- No content changes: the 6 patch files are byte-identical to v1.1.7 (text, ship-master name template, voice, paper-doll model are the same).
+
 ## 1.1.7 — 2026-12-20
 
 - Fixed the Ship Master's speaker name: HD2 picks the Ship Master's surname at random from a pool (Brostrom, Sandberg, Quinto, ...). v1.1.6 only replaced one of them, so other players still saw their own random surname.
