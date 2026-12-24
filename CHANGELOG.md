@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.1.10 — 2026-12-24
+
+- Fixed long subtitle lines being cut off / scrolling back in from the left:
+  - The v1.1.6+ text patch wrote each replaced line as a single `{0.00->END}` timing block and kept literal `\n` line breaks. Vanilla HD2 lines never contain `\n`; they split long lines into 2–6 timed blocks.
+  - v1.1.10 rebuilds all 283 CN/EN caption entries: text is split at sentence punctuation / line breaks into short chunks (display width ≤32 for Chinese, ≤45 for English; vanilla max 34 / 100) and distributed across the original total time window as multiple `{start->end}` blocks. No literal newlines remain.
+  - All 283 lines, names and the `#NAME` template fix are unchanged in wording.
+- English menu strings now fully uppercase to match vanilla style: LAST CALL, ONE MORE TOAST!, BACK TO THE BAR, RETRY, GO BACK TO THE BAR, BOTTOMS UP.
+- Added an optional **English voice pack**: `5ab4204a4e0ccbe8.patch_0` (84,480 B) + `.stream` (14,781,600 B) replaces the 328 Ship Master streams in the English voice bank (bank 17698733087289151777) with the same Femme Soule clips used by the Japanese pack. Keep voice language = English to use it; other English voices are untouched. Conflicts with other mods that replace the English Ship Master voice.
+- README: updated file list (4 base files + 2 voice files per language, up to 8), DX12 requirement note, menu/subtitle notes, technician side-effect note.
+- Unchanged: model patch (same as v1.1.9), Japanese voice patch, screenshots.
+
 ## 1.1.9 — 2026-12-21
 
 - Rebuilt the paper-doll material so its 4 textures use **new random, unique texture IDs** (HD2SDK `GenerateRandomTextureIDs=True`). Before, we had reused the material template's shared texture IDs (GenerateRandomTextureIDs=False), which can be overwritten by other mods' textures (or overwrite them) — a plausible cause of the paper-doll rendering fully transparent for some users while text/voice still worked.
