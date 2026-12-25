@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.12 — 2026-12-26
+
+- Added a **Simplified Chinese voice pack**: `928226dec7541759.patch_0` (84,480 B) + `.stream` (14,781,600 B) replaces the 328 Ship Master streams in the Chinese voice bank (archive `928226dec7541759`, bank `6212200272068150941`) with the same 328 Femme Soule clips.
+  - Keep Voice Language = 简体中文 (Chinese) to hear it; other Chinese voices stay untouched.
+  - Same method as the Japanese/English packs. All three can be installed: 4 base files + up to 6 voice files = 10 files.
+- Everything else (text patch, v1.1.11 model patch 2016×4108, Japanese/English voice packs, screenshots) is unchanged from v1.1.11.
+
 ## 1.1.11 — 2026-12-25
 
 - Fixed a startup crash on AMD RX 9070 XT / D3D12 (confirmed by the reporter: removing the model files let the game boot; the dump showed D3D12 E_INVALIDARG right after `Starting load #ID[9ba626afa44a3aa3]`).
