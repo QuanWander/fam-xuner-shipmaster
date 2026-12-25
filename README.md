@@ -1,7 +1,7 @@
 # 梵醺儿舰长 · Femme Soule Ship Master
 
 > 《绝地潜兵 2》外观 mod / Helldivers 2 cosmetic mod
-> 版本 v1.1.10 ｜ 2026-12-24
+> 版本 v1.1.11 ｜ 2026-12-25
 
 ![预览](screenshots/preview_fullbody.webp)
 
@@ -25,7 +25,7 @@
 |---|---:|---|
 | `9ba626afa44a3aa3.patch_0` | 1,756,448 B | 中/英文字幕（分段显示）、舰长名字、菜单彩蛋 |
 | `9ba626afa44a3aa3.patch_1` | 342,672 B | 梵醺儿纸片人 unit（身体 + 头） |
-| `9ba626afa44a3aa3.patch_1.gpu_resources` | 33,190,736 B | 纸片人的贴图 / 网格数据 |
+| `9ba626afa44a3aa3.patch_1.gpu_resources` | 33,166,544 B | 纸片人的贴图 / 网格数据 |
 | `9ba626afa44a3aa3.patch_1.stream` | 0 B（必须保留） | 空流文件，不能缺 |
 
 5. 再按你游戏的**语音语言**选一条语音包（2 个文件）复制进去；两种都装也可以（共 8 个文件）：
@@ -82,6 +82,7 @@
 
 ### 更新记录
 
+- **v1.1.11**：修复 AMD RX 9070 XT（D3D12）启动崩溃：4 张模型贴图 2016×4109 → 2016×4108（底部裁 1 像素，宽高满足 BC 压缩贴图 4 倍数对齐）。其余内容与 v1.1.10 相同。
 - **v1.1.10**：
   - 修复长字幕截断/乱跑：恢复原版的多段式时间码，把字幕按标点/换行拆成多个短块依次显示（不再把整段文字连同换行塞进一个时间块）。
   - 英文菜单文字改成全大写，和原版风格一致（LAST CALL / ONE MORE TOAST! / BACK TO THE BAR / RETRY / GO BACK TO THE BAR / BOTTOMS UP.）。
@@ -120,7 +121,7 @@
 |---|---:|---|
 | `9ba626afa44a3aa3.patch_0` | 1,756,448 B | Chinese / English text (multi-part timed subtitles), Ship Master name, menu strings |
 | `9ba626afa44a3aa3.patch_1` | 342,672 B | Femme Soule paper-doll unit (body + head) |
-| `9ba626afa44a3aa3.patch_1.gpu_resources` | 33,190,736 B | Paper-doll textures / mesh data |
+| `9ba626afa44a3aa3.patch_1.gpu_resources` | 33,166,544 B | Paper-doll textures / mesh data |
 | `9ba626afa44a3aa3.patch_1.stream` | 0 B (required) | Empty stream file — must exist |
 
 5. Then pick the voice pack for your **Voice Language** (2 files). You can install both (8 files total):
@@ -177,6 +178,7 @@ If you manually renumbered them during install, delete the files you actually ad
 
 ### Changelog
 
+- **v1.1.11**: Fixed a startup crash on AMD RX 9070 XT (D3D12): the 4 model textures are now 2016×4108 instead of 2016×4109 (bottom 1 pixel cropped so both dimensions are aligned to 4 for BC-compressed textures). Everything else is the same as v1.1.10.
 - **v1.1.10**:
   - Fixed long-subtitle cut-off / scrolling: restored multi-block subtitle timing and split each replaced line into several short timed chunks (no literal newlines in one big block).
   - Uppercased the English menu strings to match the vanilla style (LAST CALL / ONE MORE TOAST! / BACK TO THE BAR / RETRY / GO BACK TO THE BAR / BOTTOMS UP.).
