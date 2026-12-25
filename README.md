@@ -1,7 +1,7 @@
 # 梵醺儿舰长 · Femme Soule Ship Master
 
 > 《绝地潜兵 2》外观 mod / Helldivers 2 cosmetic mod
-> 版本 v1.1.11 ｜ 2026-12-25
+> 版本 v1.1.12 ｜ 2026-12-26
 
 ![预览](screenshots/preview_fullbody.webp)
 
@@ -28,7 +28,7 @@
 | `9ba626afa44a3aa3.patch_1.gpu_resources` | 33,166,544 B | 纸片人的贴图 / 网格数据 |
 | `9ba626afa44a3aa3.patch_1.stream` | 0 B（必须保留） | 空流文件，不能缺 |
 
-5. 再按你游戏的**语音语言**选一条语音包（2 个文件）复制进去；两种都装也可以（共 8 个文件）：
+5. 再按你游戏的**语音语言**选一条语音包（2 个文件）复制进去；三种都装也可以（共 10 个文件）：
 
 | 语音包 | 要复制的文件 | 大小 |
 |---|---|---:|
@@ -36,13 +36,17 @@
 | | `f684a08f07d67b9d.patch_0.stream` | 14,781,600 B |
 | **English** 语音 | `5ab4204a4e0ccbe8.patch_0` | 84,480 B |
 | | `5ab4204a4e0ccbe8.patch_0.stream` | 14,781,600 B |
+| **简体中文** 语音 | `928226dec7541759.patch_0` | 84,480 B |
+| | `928226dec7541759.patch_0.stream` | 14,781,600 B |
 
 > **英语语音包是什么？** 把游戏**英文语音槽里的舰长语音**也换成梵醺儿的 328 条语音（角色原声，日语）。这样你可以把游戏语音语言保持为 **English**（其它英文 NPC／语音 mod 不受影响），只有舰长说梵醺儿的声音。它不是英文配音。
+>
+> **中文语音包是什么？** 把游戏**简体中文语音槽里的舰长语音**换成同样的 328 条梵醺儿语音（角色原声，日语）。语音语言设为**简体中文**即可，其它中文语音保持原版。它不是中文配音。
 > 只装基础 4 个文件也可以用（文字 + 纸片人；语音保持原版）。
 
 6. **启动游戏。** 语言设置：
    - 文本语言：**简体中文** 或 **English**（英文版显示《酒诡》官方英文字幕）
-   - 语音语言：装日语语音 → **日本語**；装英语语音 → **English**
+   - 语音语言：装日语语音 → **日本語**；装英语语音 → **English**；装中文语音 → **简体中文**
    - 纸片人模型目前需要 **DX12**（DX11 下看不到模型；文字、语音正常）
 
 > **如果 `data` 里已有同名文件：**
@@ -66,13 +70,14 @@
 
 `f684a08f07d67b9d.patch_0` + `f684a08f07d67b9d.patch_0.stream`（日本語）
 `5ab4204a4e0ccbe8.patch_0` + `5ab4204a4e0ccbe8.patch_0.stream`（English）
+`928226dec7541759.patch_0` + `928226dec7541759.patch_0.stream`（简体中文）
 
 如果你安装时手动改过编号，则删你改名后放进 `data` 的那些文件。
 **不需要**用 Steam「验证游戏文件完整性」——本 mod 没有覆盖任何原版文件，删掉这些就回到原版。
 
 ### 冲突 / 其它说明
 
-- 占用宿主：`9ba626afa44a3aa3`（文本 + 纸片人 unit，`patch_0` / `patch_1`）、`f684a08f07d67b9d`（日语语音，`patch_0`）、`5ab4204a4e0ccbe8`（英语语音槽的舰长语音，`patch_0`）。
+- 占用宿主：`9ba626afa44a3aa3`（文本 + 纸片人 unit，`patch_0` / `patch_1`）、`f684a08f07d67b9d`（日语语音，`patch_0`）、`5ab4204a4e0ccbe8`（英语语音槽的舰长语音，`patch_0`）、`928226dec7541759`（中文语音，`patch_0`）。
   与使用同一宿主同名槽位的其它 mod 会冲突（例如别的替换英文舰长语音的 mod）。
 - 文本支持简体中文和英文（US/UK）；其它语言保持原版。
 - 纸片人只在**正面 look-at 范围**内跟着你转（脖子角度限制），不是 360° 全向 billboard。
@@ -82,6 +87,7 @@
 
 ### 更新记录
 
+- **v1.1.12**：新增**简体中文语音包**——把中文语音槽的舰长 328 条语音也换成梵醺儿语音（角色原声，日语）；日语/英语语音包保留，三种可同时安装（基础 4 + 语音 6 = 10 个文件）。其它内容与 v1.1.11 相同。
 - **v1.1.11**：修复 AMD RX 9070 XT（D3D12）启动崩溃：4 张模型贴图 2016×4109 → 2016×4108（底部裁 1 像素，宽高满足 BC 压缩贴图 4 倍数对齐）。其余内容与 v1.1.10 相同。
 - **v1.1.10**：
   - 修复长字幕截断/乱跑：恢复原版的多段式时间码，把字幕按标点/换行拆成多个短块依次显示（不再把整段文字连同换行塞进一个时间块）。
@@ -124,7 +130,7 @@
 | `9ba626afa44a3aa3.patch_1.gpu_resources` | 33,166,544 B | Paper-doll textures / mesh data |
 | `9ba626afa44a3aa3.patch_1.stream` | 0 B (required) | Empty stream file — must exist |
 
-5. Then pick the voice pack for your **Voice Language** (2 files). You can install both (8 files total):
+5. Then pick the voice pack for your **Voice Language** (2 files). You can install any or all of them (up to 10 files total):
 
 | Voice pack | Files | Size |
 |---|---|---:|
@@ -132,13 +138,17 @@
 | | `f684a08f07d67b9d.patch_0.stream` | 14,781,600 B |
 | **English** voice | `5ab4204a4e0ccbe8.patch_0` | 84,480 B |
 | | `5ab4204a4e0ccbe8.patch_0.stream` | 14,781,600 B |
+| **简体中文** 语音 | `928226dec7541759.patch_0` | 84,480 B |
+| | `928226dec7541759.patch_0.stream` | 14,781,600 B |
 
 > **What is the English voice option?** It replaces the Ship Master's voice in the **English voice slot** with the same 328 Femme Soule voice clips (her original Japanese voice). You can keep the game's Voice Language on **English** (other English NPCs / voice mods stay untouched); only the Ship Master speaks with Femme Soule's voice. It is not an English dub.
+>
+> **What is the Chinese voice option?** It replaces the Ship Master's voice in the **Simplified Chinese voice slot** with the same 328 Femme Soule voice clips (her original Japanese voice). Keep the Voice Language on **简体中文** (Chinese); other Chinese voices stay untouched. It is not a Chinese dub.
 > The 4 base files alone also work (text + paper-doll; voice stays vanilla).
 
 6. **Start the game.** Language settings:
    - Text language: **简体中文** or **English**
-   - Voice language: **日本語** for the Japanese voice files, or **English** for the English voice files
+   - Voice language: **日本語** for the Japanese voice files, **English** for the English voice files, or **简体中文** (Chinese) for the Chinese voice files
    - The paper-doll model currently requires **DX12** (in DX11 it is invisible; text and voice still work)
 
 > **If a file with the same name already exists in `data`:**
@@ -162,13 +172,14 @@ Voice (delete the pair you installed):
 
 `f684a08f07d67b9d.patch_0` + `f684a08f07d67b9d.patch_0.stream` (日本語)
 `5ab4204a4e0ccbe8.patch_0` + `5ab4204a4e0ccbe8.patch_0.stream` (English)
+`928226dec7541759.patch_0` + `928226dec7541759.patch_0.stream` (简体中文 / Chinese)
 
 If you manually renumbered them during install, delete the files you actually added instead.
 **No Steam "Verify integrity of game files" is needed** — the mod does not overwrite anything vanilla; deleting these files restores the game.
 
 ### Conflicts / notes
 
-- Host archives used: `9ba626afa44a3aa3` (text + paper-doll unit, `patch_0` / `patch_1`), `f684a08f07d67b9d` (Japanese voice, `patch_0`), `5ab4204a4e0ccbe8` (Ship Master's English voice slot, `patch_0`).
+- Host archives used: `9ba626afa44a3aa3` (text + paper-doll unit, `patch_0` / `patch_1`), `f684a08f07d67b9d` (Japanese voice, `patch_0`), `5ab4204a4e0ccbe8` (Ship Master's English voice slot, `patch_0`), `928226dec7541759` (Chinese voice, `patch_0`).
   It conflicts with other mods that use the same host/slot names (e.g. another English Ship Master voice mod).
 - Text: Simplified Chinese and English (US/UK). Other languages remain vanilla.
 - The paper-doll only turns within the **front head look-at cone** (neck limit); it is not a 360° billboard.
@@ -178,6 +189,7 @@ If you manually renumbered them during install, delete the files you actually ad
 
 ### Changelog
 
+- **v1.1.12**: Added a **Simplified Chinese voice pack** — the 328 Ship Master streams in the Chinese voice slot are now Femme Soule's voice clips (her original Japanese voice). The Japanese and English packs remain; all three can be installed together (4 base files + 6 voice files = 10 files total). Everything else is the same as v1.1.11.
 - **v1.1.11**: Fixed a startup crash on AMD RX 9070 XT (D3D12): the 4 model textures are now 2016×4108 instead of 2016×4109 (bottom 1 pixel cropped so both dimensions are aligned to 4 for BC-compressed textures). Everything else is the same as v1.1.10.
 - **v1.1.10**:
   - Fixed long-subtitle cut-off / scrolling: restored multi-block subtitle timing and split each replaced line into several short timed chunks (no literal newlines in one big block).
