@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.11 — 2026-12-25
+
+- Fixed a startup crash on AMD RX 9070 XT / D3D12 (confirmed by the reporter: removing the model files let the game boot; the dump showed D3D12 E_INVALIDARG right after `Starting load #ID[9ba626afa44a3aa3]`).
+  - The 4 BC textures were 2016×4109; height 4109 is not a multiple of 4. On D3D12 systems without unaligned block-compressed texture support, creating such a texture returns E_INVALIDARG.
+  - Rebuilt the model patch from PNGs cropped by 1 pixel at the bottom: **2016×4108**. Two BC7_UNORM + two BC1_UNORM, 13 mips; mesh/material method unchanged.
+  - `patch_1` 342,672 B (same); `.gpu_resources` **33,166,544 B** (was 33,190,736); `.stream` 0 B.
+- Everything else (text patch `9ba626afa44a3aa3.patch_0`, Japanese/English voice packs, screenshots) is unchanged from v1.1.10.
+
 ## 1.1.10 — 2026-12-24
 
 - Fixed long subtitle lines being cut off / scrolling back in from the left:
